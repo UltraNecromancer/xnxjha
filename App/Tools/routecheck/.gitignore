@@ -1,0 +1,8 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+cases*.jsonl
+results*.jsonl
+*.log
+LLMCheck
+followups.jsonl
+agent*.jsonl
+protocols*.jsonl

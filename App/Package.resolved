@@ -1,0 +1,22 @@
+{
+  "originHash" : "9f9904af8aab5b9c88598e94b126bad7fa0cdeac83eb81c87f963a5119cbd054",
+  "pins" : [
+    {
+      "identity" : "sparkle",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sparkle-project/Sparkle",
+      "state" : {
+        "revision" : "ab7d71291238df6e0492143b120c9b696a35f603"
+      }
+    },
+    {
+      "identity" : "swift-secp256k1",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/21-DOT-DEV/swift-secp256k1",
+      "state" : {
+        "revision" : "ba04e9db3567bf345af7334b8e9be5727a73cc42"
+      }
+    }
+  ],
+  "version" : 3
+}

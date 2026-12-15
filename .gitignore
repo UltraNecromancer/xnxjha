@@ -1,0 +1,25 @@
+# Build output
+.build/
+# Wrangler's local cache (Cloudflare account id) and Python bytecode from Tools/
+.wrangler/
+__pycache__/
+# Browser-automation snapshots and console logs (Playwright MCP) from checking the site
+.playwright-mcp/
+.swiftpm/
+DerivedData/
+*.xcodeproj/
+xcuserdata/
+*.xcuserstate
+
+# macOS
+.DS_Store
+
+# Never commit keys or wallets: the app keeps them in the Keychain and ~/.ihatecrypto
+.env*
+*.pem
+*.p12
+*.key
+*wallet*.txt
+
+# Release output (release.sh): archives and the appcast go to the site, not the repo
+App/dist/
